@@ -27,7 +27,7 @@ export const histories = [
     group: "프로젝트",
     items: [
       {
-        period: "2026",
+        period: "2026.10 - 진행 중",
         title: "플립사이드",
         points: [
           "녹음 속 화자별 발화 구간을 추출하고 음성 인식 결과와 시간 기준으로 결합",
