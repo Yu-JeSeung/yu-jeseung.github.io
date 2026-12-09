@@ -27,6 +27,15 @@ export const histories = [
     group: "프로젝트",
     items: [
       {
+        period: "2026",
+        title: "플립사이드",
+        points: [
+          "녹음 속 화자별 발화 구간을 추출하고 음성 인식 결과와 시간 기준으로 결합",
+          "FastAPI와 Redis로 화상미팅 초대코드 관리 및 LiveKit 입장 토큰 발급 구현",
+          "Docker와 Nginx로 LiveKit을 자체 호스팅하고 전용 서브도메인과 TLS 프록시 구성",
+        ],
+      },
+      {
         period: "2026.02 - 2026.04",
         title: "DearLook",
         points: [
@@ -77,6 +86,21 @@ export const histories = [
 ];
 
 export const projects = [
+  {
+    title: "플립사이드",
+    period: "2026",
+    subtitle: "대화 기록 및 화상미팅 서비스",
+    description:
+      "녹음에서 누가 언제 말했는지 구분하는 화자 분리 파이프라인을 구현했습니다. 백엔드에서는 초대코드를 통한 화상미팅 입장 기능을 개발했고, 인프라에서는 LiveKit 배포와 Nginx 프록시를 구성했습니다.",
+    stack: ["Python", "pyannote", "FastAPI", "Redis", "LiveKit", "Docker", "Nginx"],
+    links: [
+      {
+        label: "화상미팅 구축기",
+        href: "./blog/플립사이드-화상미팅-구축기---livekit-서브도메인과-redis-초대코드/",
+      },
+    ],
+    highlight: "AI / Backend / Infra",
+  },
   {
     title: "DearLook",
     period: "2026.02 - 2026.04",
